@@ -7,7 +7,8 @@ https://en.wikipedia.org/wiki/List_of_image-sharing_websites
 SOME HINTS:
 - image hosting site name starts w/ an "i"
 
-`                     ___+._______`
+```
+                     ___+._______`
                     `__-""   --     __"""----._____`
              `__.--"" -- ___--+---_____.     __  .+'|`
        `_.-'""  __    +:"__   | ._..+"" __    .+'   F`
@@ -29,5 +30,6 @@ SOME HINTS:
           `"""--___          L_J   | '  .'   `
                   `"""---___       |  .'`
                            `""---._|.'`
+```
 
 4x4x4 b = ?
