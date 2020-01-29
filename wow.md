@@ -6,5 +6,4 @@ https://en.wikipedia.org/wiki/List_of_image-sharing_websites
 
 SOME HINTS:
 - image hosting site name starts w/ an "i"
-- think of the number 16
 
